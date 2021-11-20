@@ -1,2 +1,1 @@
-Welcome to the eternal wiki!
- 一项伟大，无私。改变人类交易方式的项目将从此刻诞生。
+Welcome to the eternal wiki!A new trading method is about to be born, and I hope everyone's participation can be better shown to everyone.
